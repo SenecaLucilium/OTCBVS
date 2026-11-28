@@ -12,5 +12,5 @@ dependencies = ["numpy>=1.24", "Pillow>=9.1"]
 [project.scripts]
 otcbvs = "otcbvs.__main__:main"
 
-[tool.setuptools]
-packages = ["otcbvs"]
+[tool.setuptools.packages.find]
+include = ["otcbvs*"]
