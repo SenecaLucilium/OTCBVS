@@ -1,0 +1,1 @@
+person	270	5	291	32	{"pair_id":"00009/img_00011","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}

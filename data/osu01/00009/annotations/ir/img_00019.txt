@@ -1,0 +1,1 @@
+person	29	202	53	233	{"pair_id":"00009/img_00019","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}

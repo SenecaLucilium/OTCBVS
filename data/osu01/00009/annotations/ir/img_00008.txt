@@ -1,0 +1,1 @@
+person	267	17	288	44	{"pair_id":"00009/img_00008","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}

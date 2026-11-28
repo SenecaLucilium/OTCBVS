@@ -1,0 +1,1 @@
+person	55	190	79	221	{"pair_id":"00009/img_00026","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}

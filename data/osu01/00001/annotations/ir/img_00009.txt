@@ -1,0 +1,1 @@
+person	195	161	217	190	{"pair_id":"00001/img_00009","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}

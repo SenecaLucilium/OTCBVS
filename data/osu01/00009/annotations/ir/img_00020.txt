@@ -1,0 +1,1 @@
+person	33	201	57	232	{"pair_id":"00009/img_00020","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}

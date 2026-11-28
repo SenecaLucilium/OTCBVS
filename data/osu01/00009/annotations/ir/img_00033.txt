@@ -1,0 +1,1 @@
+person	89	170	113	201	{"pair_id":"00009/img_00033","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}

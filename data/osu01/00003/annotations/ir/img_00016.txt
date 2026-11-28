@@ -1,0 +1,5 @@
+person	263	89	284	116	{"pair_id":"00003/img_00016","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}
+person	179	119	200	147	{"pair_id":"00003/img_00016","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}
+person	119	154	142	184	{"pair_id":"00003/img_00016","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}
+person	54	173	77	203	{"pair_id":"00003/img_00016","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}
+person	2	31	22	57	{"pair_id":"00003/img_00016","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}

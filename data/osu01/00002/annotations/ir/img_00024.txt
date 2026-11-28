@@ -1,0 +1,2 @@
+person	34	171	57	201	{"pair_id":"00002/img_00024","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}
+person	7	6	27	32	{"pair_id":"00002/img_00024","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}

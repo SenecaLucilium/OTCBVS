@@ -48,10 +48,12 @@ person	12.25	7	31	52	{"pair_id":"scene_01/0001","modality":"ir","occluded":false
 
 ### Исходные последовательности OTCBVS
 
+Подготовленный OSU Dataset 01 находится в `data/osu01`. Изображения PNG хранятся в Git LFS, а покадровая разметка и список классов — в Git. Если после клонирования в папке есть только указатели вместо картинок, установите Git LFS и выполните `git lfs pull`. Открыть набор можно командой `python -m otcbvs gui data/osu01`.
+
 **OSU Dataset 01.** Распакуйте несколько последовательностей с файлами `groundTruth.txt` в общую папку. Импорт читает исходные рамки с угловыми координатами. По умолчанию используется соглашение MATLAB с нумерацией от единицы и включительными границами. Для подготовленных копий с другой системой координат предусмотрен `--coordinates`. В этом наборе есть эталонные рамки пешеходов и только ИК-изображения. [Архивы OSU Dataset 01](https://vcipl-okstate.org/pbvs/bench/Data/01/download.html) · [Исходный скрипт чтения разметки OSU](https://vcipl-okstate.org/pbvs/bench/Data/01/readGroundTruth.m)
 
 ```bash
-python -m otcbvs import-osu01 data/raw_osu01 data/osu01
+python -m otcbvs import-osu01 data/raw_osu01 data/osu01_custom
 python -m otcbvs evaluate data/osu01 runs/osu01.json
 ```
 

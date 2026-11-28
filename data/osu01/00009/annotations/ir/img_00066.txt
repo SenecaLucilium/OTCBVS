@@ -1,0 +1,1 @@
+person	244	38	264	64	{"pair_id":"00009/img_00066","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}

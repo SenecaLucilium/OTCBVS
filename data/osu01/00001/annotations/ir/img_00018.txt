@@ -1,0 +1,2 @@
+person	7	44	27	70	{"pair_id":"00001/img_00018","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}
+person	287	167	308	195	{"pair_id":"00001/img_00018","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}

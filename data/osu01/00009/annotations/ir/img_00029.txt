@@ -1,0 +1,1 @@
+person	66	183	90	214	{"pair_id":"00009/img_00029","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}

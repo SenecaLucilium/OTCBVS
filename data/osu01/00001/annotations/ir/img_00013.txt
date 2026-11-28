@@ -1,0 +1,1 @@
+person	325	142	347	171	{"pair_id":"00001/img_00013","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}

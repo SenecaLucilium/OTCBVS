@@ -1,0 +1,1 @@
+person	253	152	274	180	{"pair_id":"00001/img_00011","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}

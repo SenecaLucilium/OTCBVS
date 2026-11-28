@@ -1,0 +1,1 @@
+person	52	191	76	222	{"pair_id":"00009/img_00025","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}

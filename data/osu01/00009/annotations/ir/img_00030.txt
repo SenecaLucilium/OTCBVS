@@ -1,0 +1,1 @@
+person	69	182	92	212	{"pair_id":"00009/img_00030","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}

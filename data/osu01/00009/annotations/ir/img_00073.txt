@@ -1,0 +1,1 @@
+person	262	3	280	27	{"pair_id":"00009/img_00073","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}

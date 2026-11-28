@@ -1,0 +1,2 @@
+person	254	26	272	50	{"pair_id":"00005/img_00005","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}
+person	210	88	231	116	{"pair_id":"00005/img_00005","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}

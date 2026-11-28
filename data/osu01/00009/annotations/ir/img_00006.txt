@@ -1,0 +1,1 @@
+person	260	24	282	53	{"pair_id":"00009/img_00006","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}

@@ -1,0 +1,1 @@
+person	259	14	277	37	{"pair_id":"00009/img_00071","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}

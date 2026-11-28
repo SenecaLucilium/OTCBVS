@@ -1,0 +1,1 @@
+person	89	171	111	200	{"pair_id":"00009/img_00032","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}

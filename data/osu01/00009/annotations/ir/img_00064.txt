@@ -1,0 +1,1 @@
+person	239	46	259	72	{"pair_id":"00009/img_00064","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}

@@ -1,0 +1,1 @@
+person	43	197	67	228	{"pair_id":"00009/img_00023","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}

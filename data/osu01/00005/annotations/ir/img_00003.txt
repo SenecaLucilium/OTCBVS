@@ -1,0 +1,2 @@
+person	221	69	241	95	{"pair_id":"00005/img_00003","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}
+person	262	13	280	37	{"pair_id":"00005/img_00003","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}

@@ -1,0 +1,2 @@
+person	295	166	317	195	{"pair_id":"00001/img_00017","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}
+person	6	37	25	62	{"pair_id":"00001/img_00017","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}

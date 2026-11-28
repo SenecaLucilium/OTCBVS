@@ -1,0 +1,1 @@
+person	1	31	23	60	{"pair_id":"00002/img_00028","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}

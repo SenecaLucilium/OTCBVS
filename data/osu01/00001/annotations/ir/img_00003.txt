@@ -1,0 +1,1 @@
+person	22	53	46	84	{"pair_id":"00001/img_00003","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}

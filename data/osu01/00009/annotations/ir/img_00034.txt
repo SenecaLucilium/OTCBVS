@@ -1,0 +1,1 @@
+person	91	167	115	198	{"pair_id":"00009/img_00034","modality":"ir","occluded":false,"truncated":false,"track_id":null,"confidence":null}
