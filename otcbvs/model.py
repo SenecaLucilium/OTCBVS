@@ -87,7 +87,7 @@ class Sample:
         return width, height
 
     def validate(self, classes: tuple[str, ...]) -> None:
-        if "ir" not in self.images or set(self.annotations) != set(self.images):
+        if "ir" not in self.images or self.images.keys() - set(MODALITIES) or self.annotations.keys() != self.images.keys():
             raise ValueError("Кадр должен содержать ИК-изображение и состояние разметки для каждой модальности")
         ir = self.images["ir"]
         if ir.dtype != np.uint8 or ir.ndim != 2 or ir.size == 0:

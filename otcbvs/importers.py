@@ -5,7 +5,7 @@ from math import isfinite
 from pathlib import Path
 
 from .batch import output_directory
-from .dataset import IMAGE_SUFFIXES, load_image, save_sample, write_classes
+from .dataset import IMAGE_SUFFIXES, load_image, save_frame, write_classes
 from .model import Annotation, Box, FrameKey, Sample
 
 NATIVE_BOX = re.compile(r"\(\s*(-?\d+)\s+(-?\d+)\s+(-?\d+)\s+(-?\d+)\s*\)")
@@ -105,11 +105,11 @@ def clipped_annotations(key, modality, objects, width, height):
     return tuple(items)
 
 
-def add_frame(staging, key, paths, objects, classes):
+def add_frame(directory, key, paths, objects, classes):
     images = {modality: load_image(path, modality) for modality, path in paths.items()}
     height, width = images["ir"].shape
     annotations = {modality: clipped_annotations(key, modality, objects, width, height) for modality in images}
-    save_sample(staging, Sample(key, images, annotations), classes)
+    save_frame(directory, Sample(key, images, annotations), classes)
 
 
 def import_osu01(source: Path, destination: Path, coordinates: str) -> dict:
@@ -132,7 +132,7 @@ def import_osu01(source: Path, destination: Path, coordinates: str) -> dict:
                 if not path.is_file():
                     raise ValueError(f"В OSU Dataset 01 отсутствует кадр {path}")
                 key = FrameKey(sequence, path.stem)
-                add_frame(staging, key, {"ir": path}, objects, classes)
+                add_frame(staging / sequence, key, {"ir": path}, objects, classes)
                 handled += 1
         if not handled:
             raise ValueError("В исходном датасете нет кадров")
@@ -175,19 +175,11 @@ def import_sequence(destination: Path, sequence: str, ir_directory: Path, rgb_di
         if not class_file.is_file() or tuple(class_file.read_text(encoding="utf-8-sig").splitlines()) != classes:
             raise ValueError("Добавить последовательность можно в набор с классами person и vehicle в этом порядке")
     with output_directory(target) as staging:
-        root = staging
-        if append:
-            root = staging / "tree"
-        else:
-            write_classes(root, classes)
+        directory = staging if append else staging / sequence
+        if not append:
+            write_classes(staging, classes)
         for index, path in infrared.items():
             key = FrameKey(sequence, f"{index:06d}")
             paths = {"ir": path, "rgb": visible[index]} if index in visible else {"ir": path}
-            add_frame(root, key, paths, tracked.get(index), classes)
-        if append:
-            assembled = root / sequence
-            for child in assembled.iterdir():
-                child.rename(staging / child.name)
-            assembled.rmdir()
-            root.rmdir()
+            add_frame(directory, key, paths, tracked.get(index), classes)
     return {"frames": len(infrared), "paired_frames": len(visible), "annotated_frames": len(tracked), "sequence": sequence, "classes": classes}

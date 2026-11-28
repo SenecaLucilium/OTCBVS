@@ -89,11 +89,16 @@ class Dataset:
 
 
 def save_sample(root: Path, sample: Sample, classes: tuple[str, ...]) -> float:
+    return save_frame(root / sample.key.sequence, sample, classes)
+
+
+def save_frame(directory: Path, sample: Sample, classes: tuple[str, ...]) -> float:
     sample.validate(classes)
     error = 0.0
     for modality, array in sample.images.items():
-        write_image(root / sample.key.sequence / "images" / modality / f"{sample.key.frame}.png", array)
+        write_image(directory / "images" / modality / f"{sample.key.frame}.png", array)
         items = sample.annotations[modality]
         if items is not None:
-            error = max(error, write_annotations(annotation_path(root, sample.key, modality), sample.key, modality, items))
+            path = directory / "annotations" / modality / f"{sample.key.frame}.txt"
+            error = max(error, write_annotations(path, sample.key, modality, items))
     return error
